@@ -21,7 +21,7 @@
 <div id="homeView">
   <header>
     <h1>Bienvenido a los Planogramas Web</h1>
-    <p class="sub">POGS 2026 (OCT2026)</p>
+    <p class="sub">POGS 2026 (OCT/DIC2026)</p>
 
     <div class="tiendas">
       <button class="btn-tienda" onclick="abrirTienda('oxxo', this)">
@@ -285,21 +285,6 @@ function generarFiltrosPorTienda(tienda) {
   if (tienda === "oxxo") {
     f.innerHTML = `
  
-
-<div class="filtro-grupo">
-  <span>Mes:</span>
-
-  <button class="filtro-btn"
-          onclick="setFiltro('mes','OCT26',this)">
-    OCT26
-  </button>
-
-  <button class="filtro-btn"
-          onclick="setFiltro('mes','NOV26',this)">
-    NOV26
-  </button>
-
-</div>
 
 
   <div class="filtro-grupo">
